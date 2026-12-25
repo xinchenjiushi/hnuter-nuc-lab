@@ -1,0 +1,14 @@
+[Unit]
+Description=Hnuter DRCDA V2 6 kg faster XY experiment
+
+[Service]
+EnvironmentFile=%h/.config/hnuter/ros.env
+Type=exec
+WorkingDirectory=%h/hnuter_ctrl/offboard_v2_6kg_servo_delay_fast_xy
+ExecStart=/bin/bash %h/hnuter_ctrl/offboard_v2_6kg_servo_delay_fast_xy/start.sh xy15-low-gain-servo-delay-fast-xy
+Environment=ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=no
+KillSignal=SIGINT
+TimeoutStopSec=12
+UMask=0077

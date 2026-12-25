@@ -1,0 +1,15 @@
+[Unit]
+Description=Hnuter system identification experiment
+
+[Service]
+EnvironmentFile=%h/.config/hnuter/ros.env
+Type=exec
+WorkingDirectory=%h/hnuter_ctrl/offboard_sysid_v1
+ExecStart=/bin/bash %h/hnuter_ctrl/offboard_sysid_v1/start.sh sysid
+RuntimeDirectory=hnuter-sysid
+RuntimeDirectoryMode=0700
+Environment=PYTHONDONTWRITEBYTECODE=1
+UMask=0077
+Restart=no
+KillSignal=SIGINT
+TimeoutStopSec=12

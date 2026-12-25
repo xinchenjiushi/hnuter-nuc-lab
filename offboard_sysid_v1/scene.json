@@ -1,0 +1,13 @@
+{
+  "name": "attitude_diagnostics_16",
+  "transition_s": 3.0,
+  "settling_s": 3.0,
+  "settling_timeout_s": 15.0,
+  "recording_s": 10.0,
+  "max_speed_m_s": 0.2,
+  "max_body_rate_deg_s": 10.0,
+  "max_acceleration_m_s2": 0.6,
+  "max_position_error_m": 0.25,
+  "abort_position_error_m": 0.5,
+  "actions_deg": [[0,0], [10,0], [-10,0], [20,0], [-20,0], [0,0], [0,10], [0,-10], [0,20], [0,-20], [0,0], [10,10], [10,-10], [-10,10], [-10,-10], [0,0]]
+}
